@@ -1,0 +1,19 @@
+{
+    "agents": [
+        "opencode",
+        "gemini"
+    ],
+    "guidelines": true,
+    "mcp": true,
+    "nightwatch_mcp": false,
+    "sail": false,
+    "skills": [
+        "laravel-best-practices",
+        "configuring-horizon",
+        "pennant-development",
+        "livewire-development",
+        "pest-testing",
+        "echo-development",
+        "tailwindcss-development"
+    ]
+}
